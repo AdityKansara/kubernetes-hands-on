@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx-2
+  labels:
+    environment: production
+    app: myapp
+    tier: front-end
+spec:
+  containers:
+    - name: nginxcontainername2
+      image: nginx
